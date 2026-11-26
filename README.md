@@ -1,5 +1,7 @@
 # KontoCSV for Claude
 
+[![mcptry](https://mcptry.com/badge/de.kontocsv/mcp)](https://mcptry.com/servers/de.kontocsv/mcp)
+
 KontoCSV is a remote MCP connector and Claude skill for converting PDF bank, card, and payment statements or transaction CSV files into validated accounting-ready exports.
 
 The public Claude workflow deliberately keeps source documents outside Claude attachments. The connector creates a short-lived KontoCSV browser-upload link, the user selects the document directly on KontoCSV, and Claude then uses KontoCSV tools to inspect the source, prepare an existing-credit conversion, request explicit confirmation, track validation, and return an eligible export.
